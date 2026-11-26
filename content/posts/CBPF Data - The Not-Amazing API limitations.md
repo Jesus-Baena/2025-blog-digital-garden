@@ -53,3 +53,6 @@ Let's acknowledge where the system succeeds. The transparency of the data is com
 
 En conclusion, the exploitation of the data is limited to these endpoints being operational: [[Report Available Endpoints CBPF]]
 
+
+UPDATE Nov 28th, 2026. 
+I have created a demo to show all the data available from these API endpoints. The demo is available at https://baena.ai/demos/pooled-funds 
